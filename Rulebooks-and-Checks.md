@@ -1,5 +1,3 @@
-# Rulebooks and Checks
-
 ## Overview
 
 ConfigMate is a tool engineered to scrutinize the contents of configuration files against a set of user-defined rules. These rules are crafted by engineers employing ConfigMate, customized to the distinct specifications of their configurations. The crux of ConfigMate revolves around three principal entities: **Rulebooks**, **Rules**, and **Checks**, which together orchestrate a structured and user-driven validation procedure.
